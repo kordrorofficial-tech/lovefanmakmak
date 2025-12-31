@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  background:
+    radial-gradient(circle at 20% 20%, #ffffff22 2px, transparent 3px),
+    radial-gradient(circle at 70% 15%, #ffffff33 2px, transparent 3px),
+    linear-gradient(#040b2e,#010515);
+  background-size:200px 200px,260px 260px,100% 100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family: Arial, sans-serif;
+  color:white;
+  overflow:hidden;
+}
+
+/* พระจันทร์ */
+.moon{
+  position:absolute;
+  top:8%;
+  right:12%;
+  width:90px;
+  height:90px;
+  border-radius:50%;
+  background:#fff7cf;
+  box-shadow:0 0 35px #fff7cf;
+}
+
+/* ทะเล */
+.sea{
+  position:absolute;
+  bottom:0;
+  width:200%;
+  height:40%;
+  background:
+    linear-gradient(180deg,#045a8d,#022c4a),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(255,255,255,.08) 0,
+      rgba(255,255,255,.08) 2px,
+      transparent 4px,
+      transparent 8px
+    );
+  animation:waves 8s linear infinite;
+}
+
+@keyframes waves{
+  from{transform:translateX(0);}
+  to{transform:translateX(-50%);}
+}
+
+/* กล่องข้อความ */
+.card{
+  z-index:10;
+  text-align:center;
+  max-width:90%;
+}
+
+h1{font-size:2.4rem;}
+h2{font-size:2rem;}
+p{font-size:1.5rem;}
+
+/* fade */
+.fade{
+  animation:fade 4s forwards;
+}
+@keyframes fade{
+  0%{opacity:0;}
+  20%{opacity:1;}
+  80%{opacity:1;}
+  100%{opacity:0;}
+}
+
+button{
+  padding:14px 28px;
+  border:none;
+  bo
